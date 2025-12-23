@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    color:#e436a2;
+   
+}
+.box_container{
+    width: 100%;
+    height: 100%;
+    background-image:url(../img/neon-gaming-background\ \(5\).jpg);
+    background-size: 100%;
+    background-repeat:no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.regis{
+    background-color: rgba(0, 0, 0, 0.406);
+    width: 380px;
+    display: flex;
+    /* align-items: center;*/
+    justify-content: center; 
+    height: 400px; 
+     /* padding-left: 2%;  */
+     border-radius: 25px;
+}
+form{
+    text-align: center;
+}
+label{
+    font-size: 2rem;
+   text-align: center;
+}
+input{
+     margin-bottom: 2%;  
+     width: 100%; 
+     height: 10%;
+     border-radius: 15px;
+     padding-left: 5%;
+     background-color: rgba(255, 255, 255, 0.482);
+}
+h1{
+    margin-top: 2%;
+    /* margin-left: 9%; */
+     text-align: center; 
+
+}
+.header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.link{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-left: 5%; */
+}
+button{
+    width: 100%;
+    /* margin-left: 6%; */
+      border-radius: 15px;
+      font-size: 1.2rem;
+      color:#e436a2;
+      background-color: rgba(255, 255, 255, 0.482);
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
